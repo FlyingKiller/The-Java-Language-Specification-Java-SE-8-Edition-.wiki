@@ -6,12 +6,12 @@
 * 3.6. [White Space](#White Space)
 * 3.7. [注释](#Unicode)
 * 3.8. [标识符](#Unicode)
-* 3.9. [Keywords](#Keywords)
+* 3.9. [Keywords](Keywords)
 * 3.10. [Literals](#Literals)
 * 3.11. [Separators](#Separators)
 * 3.12. [Operators](#Operators)
 
-### <span id = "Keywords"> 3.9 关键字 </span>
+### [Keywords] 3.9 关键字
    50个由ASCII字母组成的字符序列被用作关键字，并且他们不能被用做标识符  
    _Keyword:_  
     _(one of)_  
